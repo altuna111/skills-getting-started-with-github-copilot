@@ -8,6 +8,9 @@
       "name": "Launch Mergington WebApp",
       "type": "debugpy",
       "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "subProcess": true,
       "module": "uvicorn",
       "args": [
         "src.app:app",
